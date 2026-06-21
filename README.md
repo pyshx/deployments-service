@@ -21,8 +21,9 @@ cp .env.example .env       # local config; the dev JWT secret is already filled 
 make run                   # builds, migrates, seeds, and serves on :8080
 ```
 
-On first boot it creates the SQLite database, applies migrations, and seeds 36
-sample deployments. You'll see `http server listening addr=:8080`.
+On first boot it creates the SQLite database, applies migrations, and seeds the
+sample data (72 deployments across nine services). You'll see `http server
+listening addr=:8080`.
 
 In a second terminal, mint a token and call the API:
 

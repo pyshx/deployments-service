@@ -61,8 +61,9 @@ func Seed(ctx context.Context, pool *sql.DB) (int, error) {
 	return len(seedData), nil
 }
 
-// seedData covers six services and all six statuses, spread across roughly three
-// months so listing and time-ordering have something interesting to show.
+// seedData covers nine services and every status, spread across about eight
+// months (January–August 2025) so listing, filtering, and time-ordering all have
+// something interesting to show.
 var seedData = []seedRow{
 	// billing-api
 	{"deploy_1001", "billing-api", "succeeded", 184, "2025-03-04T09:12:00Z", "a1b2c3d"},
@@ -111,4 +112,49 @@ var seedData = []seedRow{
 	{"deploy_6004", "payments-gateway", "canceled", 52, "2025-05-20T08:50:00Z", "88d99e0"},
 	{"deploy_6005", "payments-gateway", "succeeded", 151, "2025-06-09T10:44:00Z", "99e00f1"},
 	{"deploy_6006", "payments-gateway", "queued", 0, "2025-06-20T21:28:00Z", "00f1102"},
+
+	// More history for the services above — earlier deploys from the start of the
+	// year and a few from mid-summer, so the window isn't just spring.
+	{"deploy_1007", "billing-api", "queued", 0, "2025-01-15T08:30:00Z", "7a1b2c0"},
+	{"deploy_1008", "billing-api", "succeeded", 176, "2025-07-08T10:15:00Z", "7a1b2c1"},
+	{"deploy_2007", "auth-service", "succeeded", 91, "2025-02-03T09:20:00Z", "7b2c3d0"},
+	{"deploy_2008", "auth-service", "rolled_back", 188, "2025-07-19T14:05:00Z", "7b2c3d1"},
+	{"deploy_3007", "web-frontend", "canceled", 47, "2025-01-28T16:40:00Z", "7c3d4e0"},
+	{"deploy_3008", "web-frontend", "succeeded", 205, "2025-08-02T11:50:00Z", "7c3d4e1"},
+	{"deploy_4007", "notifications-worker", "succeeded", 58, "2025-02-17T07:25:00Z", "7d4e5f0"},
+	{"deploy_4008", "notifications-worker", "failed", 433, "2025-07-30T22:10:00Z", "7d4e5f1"},
+	{"deploy_5007", "search-indexer", "succeeded", 705, "2025-01-09T03:55:00Z", "7e5f600"},
+	{"deploy_5008", "search-indexer", "queued", 0, "2025-08-14T20:30:00Z", "7e5f601"},
+	{"deploy_6007", "payments-gateway", "failed", 312, "2025-02-25T13:15:00Z", "7f6a700"},
+	{"deploy_6008", "payments-gateway", "succeeded", 129, "2025-07-22T08:45:00Z", "7f6a701"},
+
+	// api-gateway
+	{"deploy_7001", "api-gateway", "succeeded", 121, "2025-01-12T10:00:00Z", "a70b001"},
+	{"deploy_7002", "api-gateway", "failed", 254, "2025-02-08T15:30:00Z", "a70b002"},
+	{"deploy_7003", "api-gateway", "succeeded", 118, "2025-03-15T09:45:00Z", "a70b003"},
+	{"deploy_7004", "api-gateway", "rolled_back", 377, "2025-04-19T18:20:00Z", "a70b004"},
+	{"deploy_7005", "api-gateway", "succeeded", 134, "2025-05-21T12:10:00Z", "a70b005"},
+	{"deploy_7006", "api-gateway", "canceled", 39, "2025-06-11T07:35:00Z", "a70b006"},
+	{"deploy_7007", "api-gateway", "running", 0, "2025-07-16T14:50:00Z", "a70b007"},
+	{"deploy_7008", "api-gateway", "succeeded", 127, "2025-08-09T11:25:00Z", "a70b008"},
+
+	// data-pipeline
+	{"deploy_8001", "data-pipeline", "succeeded", 842, "2025-01-20T02:30:00Z", "b80c001"},
+	{"deploy_8002", "data-pipeline", "failed", 1203, "2025-02-14T23:15:00Z", "b80c002"},
+	{"deploy_8003", "data-pipeline", "succeeded", 778, "2025-03-23T04:40:00Z", "b80c003"},
+	{"deploy_8004", "data-pipeline", "succeeded", 805, "2025-04-26T05:55:00Z", "b80c004"},
+	{"deploy_8005", "data-pipeline", "rolled_back", 1450, "2025-05-30T21:05:00Z", "b80c005"},
+	{"deploy_8006", "data-pipeline", "running", 0, "2025-06-14T19:20:00Z", "b80c006"},
+	{"deploy_8007", "data-pipeline", "queued", 0, "2025-07-25T16:00:00Z", "b80c007"},
+	{"deploy_8008", "data-pipeline", "succeeded", 769, "2025-08-18T03:10:00Z", "b80c008"},
+
+	// ml-inference
+	{"deploy_9001", "ml-inference", "succeeded", 268, "2025-01-26T11:40:00Z", "c90d001"},
+	{"deploy_9002", "ml-inference", "canceled", 55, "2025-02-22T17:50:00Z", "c90d002"},
+	{"deploy_9003", "ml-inference", "failed", 396, "2025-03-28T08:05:00Z", "c90d003"},
+	{"deploy_9004", "ml-inference", "succeeded", 241, "2025-04-30T13:35:00Z", "c90d004"},
+	{"deploy_9005", "ml-inference", "succeeded", 259, "2025-05-27T10:25:00Z", "c90d005"},
+	{"deploy_9006", "ml-inference", "rolled_back", 482, "2025-06-13T15:15:00Z", "c90d006"},
+	{"deploy_9007", "ml-inference", "running", 0, "2025-07-11T09:00:00Z", "c90d007"},
+	{"deploy_9008", "ml-inference", "succeeded", 233, "2025-08-21T12:40:00Z", "c90d008"},
 }
