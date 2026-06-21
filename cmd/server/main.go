@@ -4,7 +4,7 @@ package main
 import (
 	"go.uber.org/fx"
 
-	"deployments/internal/app"
+	"github.com/pyshx/deployments-service/internal/app"
 )
 
 func main() {

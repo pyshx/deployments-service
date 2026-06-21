@@ -1,4 +1,4 @@
-module deployments
+module github.com/pyshx/deployments-service
 
 go 1.25.4
 

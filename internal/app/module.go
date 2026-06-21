@@ -16,12 +16,12 @@ import (
 	"go.uber.org/fx"
 	"go.uber.org/fx/fxevent"
 
-	"deployments/internal/application"
-	"deployments/internal/domain/deployment"
-	"deployments/internal/infrastructure/auth"
-	"deployments/internal/infrastructure/config"
-	"deployments/internal/infrastructure/sqlite"
-	"deployments/internal/interfaces/httpapi"
+	"github.com/pyshx/deployments-service/internal/application"
+	"github.com/pyshx/deployments-service/internal/domain/deployment"
+	"github.com/pyshx/deployments-service/internal/infrastructure/auth"
+	"github.com/pyshx/deployments-service/internal/infrastructure/config"
+	"github.com/pyshx/deployments-service/internal/infrastructure/sqlite"
+	"github.com/pyshx/deployments-service/internal/interfaces/httpapi"
 )
 
 // Module is the full dependency graph for the service.

@@ -6,7 +6,7 @@ package httpapi
 import (
 	"time"
 
-	"deployments/internal/domain/deployment"
+	"github.com/pyshx/deployments-service/internal/domain/deployment"
 )
 
 // deploymentDTO is the JSON representation of a deployment. It matches the shape

@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"deployments/internal/application"
+	"github.com/pyshx/deployments-service/internal/application"
 )
 
 // Handler serves the deployment endpoints. It holds the application service and

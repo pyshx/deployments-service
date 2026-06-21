@@ -5,8 +5,8 @@ import (
 	"errors"
 	"testing"
 
-	"deployments/internal/application"
-	"deployments/internal/domain/deployment"
+	"github.com/pyshx/deployments-service/internal/application"
+	"github.com/pyshx/deployments-service/internal/domain/deployment"
 )
 
 // fakeRepo is a hand-rolled stub so the service tests stay in-memory and don't

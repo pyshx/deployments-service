@@ -6,7 +6,7 @@ import (
 	"log/slog"
 	"net/http"
 
-	"deployments/internal/domain/deployment"
+	"github.com/pyshx/deployments-service/internal/domain/deployment"
 )
 
 // errorBody is the consistent envelope for every error response.

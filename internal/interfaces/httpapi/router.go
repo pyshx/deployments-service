@@ -4,7 +4,7 @@ import (
 	"log/slog"
 	"net/http"
 
-	"deployments/internal/infrastructure/auth"
+	"github.com/pyshx/deployments-service/internal/infrastructure/auth"
 )
 
 // NewRouter builds the HTTP handler for the service. The read endpoints sit

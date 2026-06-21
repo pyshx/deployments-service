@@ -6,7 +6,7 @@ package application
 import (
 	"context"
 
-	"deployments/internal/domain/deployment"
+	"github.com/pyshx/deployments-service/internal/domain/deployment"
 )
 
 // DeploymentService exposes the read operations the API needs.

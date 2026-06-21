@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"time"
 
-	"deployments/internal/domain/deployment"
-	"deployments/internal/infrastructure/sqlite/db"
+	"github.com/pyshx/deployments-service/internal/domain/deployment"
+	"github.com/pyshx/deployments-service/internal/infrastructure/sqlite/db"
 )
 
 // Repository is the SQLite-backed implementation of deployment.Repository. It

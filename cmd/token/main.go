@@ -9,8 +9,8 @@ import (
 	"os"
 	"time"
 
-	"deployments/internal/infrastructure/auth"
-	"deployments/internal/infrastructure/config"
+	"github.com/pyshx/deployments-service/internal/infrastructure/auth"
+	"github.com/pyshx/deployments-service/internal/infrastructure/config"
 )
 
 func main() {

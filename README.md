@@ -17,6 +17,8 @@ and JWT-protected endpoints.
 ## Quickstart (under 2 minutes)
 
 ```bash
+git clone https://github.com/pyshx/deployments-service.git
+cd deployments-service
 cp .env.example .env       # local config; the dev JWT secret is already filled in
 make run                   # builds, migrates, seeds, and serves on :8080
 ```

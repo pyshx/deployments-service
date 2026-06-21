@@ -9,7 +9,7 @@ import (
 	"sort"
 	"strings"
 
-	"deployments/migrations"
+	"github.com/pyshx/deployments-service/migrations"
 )
 
 // Migrate applies any embedded migration files that haven't run yet, in filename

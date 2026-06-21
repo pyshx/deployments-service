@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"fmt"
 
-	"deployments/internal/infrastructure/sqlite/db"
+	"github.com/pyshx/deployments-service/internal/infrastructure/sqlite/db"
 )
 
 // seedRow is one canned deployment event. Timestamps are RFC3339 text, matching

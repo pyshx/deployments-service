@@ -11,10 +11,10 @@ import (
 	"testing"
 	"time"
 
-	"deployments/internal/application"
-	"deployments/internal/infrastructure/auth"
-	"deployments/internal/infrastructure/sqlite"
-	"deployments/internal/interfaces/httpapi"
+	"github.com/pyshx/deployments-service/internal/application"
+	"github.com/pyshx/deployments-service/internal/infrastructure/auth"
+	"github.com/pyshx/deployments-service/internal/infrastructure/sqlite"
+	"github.com/pyshx/deployments-service/internal/interfaces/httpapi"
 )
 
 const testSecret = "test-secret"

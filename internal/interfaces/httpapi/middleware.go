@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"deployments/internal/infrastructure/auth"
+	"github.com/pyshx/deployments-service/internal/infrastructure/auth"
 )
 
 // requireAuth rejects any request that doesn't carry a valid bearer token. The
