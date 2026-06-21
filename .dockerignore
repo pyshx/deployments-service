@@ -1,0 +1,16 @@
+# Keep the build context small and free of local-only files.
+.git
+.gitignore
+bin/
+tmp/
+data/
+docs/
+.env
+*.db
+*.db-shm
+*.db-wal
+scripts/
+README.md
+AGENTS.md
+AGENTS.local.md
+SECURITY.md

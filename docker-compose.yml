@@ -1,0 +1,16 @@
+services:
+  deployments:
+    build: .
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    # Keep the database on a named volume so data survives container restarts.
+    # DB_PATH points inside the volume regardless of what .env says.
+    environment:
+      DB_PATH: /data/deployments.db
+    volumes:
+      - deployments-data:/data
+
+volumes:
+  deployments-data:

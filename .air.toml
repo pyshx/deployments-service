@@ -1,0 +1,14 @@
+# Live reload for local development. See https://github.com/air-verse/air.
+root = "."
+tmp_dir = "tmp"
+
+[build]
+  cmd = "go build -o ./tmp/server ./cmd/server"
+  bin = "./tmp/server"
+  include_ext = ["go"]
+  exclude_dir = ["tmp", "bin", "data", "docs", ".git", "scripts"]
+  delay = 200
+  stop_on_error = true
+
+[log]
+  time = true
